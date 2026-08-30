@@ -1,0 +1,18 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Datasets and Large Files
+*.csv
+*.json
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# Python & IDE Cache
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/

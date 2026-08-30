@@ -1,0 +1,16 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Large Datasets & Model Files
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Python execution caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
